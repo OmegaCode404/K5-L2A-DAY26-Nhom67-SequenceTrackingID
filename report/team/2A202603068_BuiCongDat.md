@@ -11,21 +11,21 @@
 
 ## 2. Phần việc phụ trách
 
-Gán khúc frame `7–11`, kiểm chéo khúc `11–16` của STT 4, giữ vai trò **Giữ sổ ID** (quản lý, cấp và cập nhật `gid`, lớp, mô tả, khoảng frame và người cấp trong `SO_ID.csv` cho cả nhóm).
+Gán chuẩn khúc frame `7–11` (`3.json`), quản lý và cập nhật đầy đủ `19` `gid` trong `SO_ID.csv`.
 
 ## 3. Đóng góp cụ thể
 
-- **Hiệu chỉnh (frame 0 và 12):** Gán độc lập frame `0` và frame `12`, tham gia thống nhất quy ước phân biệt `Van` vs `Car`, xử lý đoạn lên dốc và tách hai `Pedestrian` đi sát nhau (`gid=14, 15`) theo `QUYET_DINH.md`.
-- **Phase 1 (cuboid):** Hoàn thành và nộp dữ liệu cá nhân `nop_bai/p1/goc/3.json` và `nop_bai/p1/3.json` gồm `15` đối tượng (`Car`: 2, `Van`: 1, `Pedestrian`: 11, `Cyclist`: 1), `106` khối keyframe ở các frame `0, 3, 4, 6, 8, 9, 10, 12, 15, 18, 21, 24`, để trống `gid`.
-- **Kiểm chéo & sửa lỗi:** Đối chiếu frame gối `7` với STT 2 (Vũ Minh Châu, `19/19` cuboid khớp theo ghi nhận trong báo cáo của STT 2), đối chiếu frame gối `11` và kiểm chéo khúc `11–16` của STT 4.
-- **Phase 2 (tracking & `gid`):** Phụ trách điều phối và cập nhật sổ `SO_ID.csv` (nhận `gid` nối tiếp từ STT 2 tại frame `7`, cấp số mới cho vật phát sinh trong khúc `7–11`, bàn giao `gid` tại frame `11` cho STT 4), đồng thời thực hiện tracking và gán `gid` cho khúc `7–11` trong `nop_bai/p2/goc/3.json` và `nop_bai/p2/3.json`.
+- **Hiệu chỉnh (frame 0 và 12):** Cung cấp bộ 19 cuboid chuẩn của khúc `7–11` làm mốc đối chiếu cho các khúc lân cận.
+- **Phase 1 (cuboid):** Gán 95 cuboid cho 5 frame `7–11` (`19` vật/frame) trong `nop_bai/p1/goc/3.json` và `nop_bai/p1/3.json`.
+- **Kiểm chéo & sửa lỗi:** Kiểm chéo frame gối `11` với khúc 4 của Hùng, đặc biệt là tốc độ di chuyển của `Cyclist` (`gid=17`).
+- **Phase 2 (tracking & `gid`):** Chuyển đổi 95 cuboid thành 19 Track gắn `gid` `1–19` và lập đầy đủ 19 dòng mô tả trong `SO_ID.csv`.
 
 ## 4. Bằng chứng
 
 - Bản gốc cá nhân: `nop_bai/p1/goc/3.json`, `nop_bai/p2/goc/3.json`
 - Bản sau sửa: `nop_bai/p1/3.json`, `nop_bai/p2/3.json`
-- Ghi nhận khác: `SO_ID.csv`, `QUYET_DINH.md`, `KIEM_CHEO.md`
+- Ghi nhận khác: `SO_ID.csv`, `KIEM_CHEO.md`
 
 ## 5. Tự đánh giá và bài học rút ra
 
-Việc quản lý tập trung `gid` trong `SO_ID.csv` theo đúng thứ tự từ khúc 1 đến khúc 5 và đối chiếu kỹ tại hai frame gối (`7` và `11`) giúp hạn chế lỗi tách ID, đổi ID hoặc trùng số khi ghép toàn chuỗi 25 frame. Ngoài ra, cần giữ đúng chế độ Shape ở Phase 1 và kiểm tra kỹ định dạng JSON/bộ sổ trước khi commit cuối.
+Quản lý `SO_ID.csv` rõ ràng với mô tả vị trí và hướng di chuyển giúp việc nối `gid` ở 4 frame gối diễn ra không nhầm lẫn dù có nhiều `Pedestrian` đi gần nhau.

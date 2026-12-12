@@ -1,0 +1,20 @@
+gid,lop,mo_ta,frame_dau,frame_cuoi,nguoi_cap
+1,Car,Car do gan ben trai x=15.7 y=6.1,0,24,1
+2,Car,Car do xa hon ben trai x=23.7 y=6.2,0,24,1
+3,Van,Van di chuyen ve -x tu x=34.8 y=3.5,0,24,1
+4,Pedestrian,Nguoi di bo ben phai x=21.6 y=-9.2 di +x,0,24,1
+5,Pedestrian,Nguoi di bo nhom truoc x=14.4 y=-5.1 di +x,0,24,1
+6,Pedestrian,Nguoi di bo nhom truoc x=14.1 y=-6.1 di +x,0,24,1
+7,Pedestrian,Nguoi di bo nhom truoc x=14.1 y=-6.8 di +x,0,24,1
+8,Pedestrian,Nguoi di bo nhom truoc x=14.2 y=-7.5 di +x,0,24,1
+9,Pedestrian,Nguoi di bo nhom truoc x=13.7 y=-8.3 di +x,0,24,1
+10,Pedestrian,Nguoi di bo phia sau x=-9.3 y=-5.5 di -x,0,24,1
+11,Pedestrian,Nguoi di bo phia sau x=-9.2 y=-4.8 di -x,0,24,1
+12,Pedestrian,Nguoi di bo phia sau xa x=-19.2 y=-5.1 di -x,0,24,1
+13,Pedestrian,Nguoi di bo phia sau xa x=-19.3 y=-4.4 di -x,0,24,1
+14,Pedestrian,Nguoi di bo phia truoc xa x=33.8 y=-5.0 di -x,0,24,1
+15,Pedestrian,Nguoi di bo phia truoc xa x=33.8 y=-5.1 di -x,0,24,1
+16,Pedestrian,Nguoi di bo phia truoc xa x=33.6 y=-3.8 di -x,0,24,1
+17,Cyclist,Nguoi di xe dap x=22.4 y=4.1 di -x toc do -1.02 m/frame,0,24,1
+18,Pedestrian,Nguoi di bo ben trai x=22.8 y=8.7 di +x,0,24,1
+19,Pedestrian,Nguoi di bo ben trai x=22.7 y=8.0 di +x,0,24,1
